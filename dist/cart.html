@@ -1,0 +1,35 @@
+<div class="cart">
+  <h2>Cart</h2>
+  <div class="data">
+    <div id="cartItems"></div>
+  </div>
+  <hr />
+  <div
+    id="cartSubtotal"
+    style="display: none; margin-top: 15px; font-size: 18px"
+  >
+    Subtotal: <strong>₦0</strong>
+  </div>
+  <div class="butt">
+    <button id="clearCartBtn" onclick="clearCart()">
+      <p>
+        Empty Cart
+        <span class="material-symbols-outlined"> remove_shopping_cart </span>
+      </p>
+    </button>
+    <p id="emptyCartMessage" style="display: none">Cart is empty</p>
+    <p id="closeCart" align="center">
+      Close <span class="material-symbols-outlined"> close </span>
+    </p>
+  </div>
+</div>
+<style>
+  #closeCart {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    padding: 10px;
+    cursor: pointer;
+  }
+</style>

@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "Men'S Oversized Graphic T-Shirt",
+    "price": 12840,
+    "Category": "shirt",
+    "customer": "men",
+    "image": "products/man2.webp"
+  },
+  {
+    "id": 2,
+    "name": "Quick-Dry Athletic T-Shirt - White Tee with ARCANE Golden Graphic ",
+    "price": 10000,
+    "Category": "shirt",
+    "customer": "all",
+    "image": "products/men4.webp"
+  },
+  {
+    "id": 3,
+    "name": "Arcane Ekko & Jinx Unisex Retro Anime Graphic Hoodie",
+    "price": 25000,
+    "Category": "hoodie",
+    "customer": "all",
+    "image": "products/hoodie6.webp"
+  },
+  {
+    "id": 4,
+    "name": "Women'S Casual Graphic Print Hoodie - Arcane Themed, Long Sleeve, Zip-Up ",
+    "price": 24781,
+    "Category": "hoodie",
+    "customer": "women",
+    "image": "products/woodie1.webp"
+  },
+  {
+    "id": 5,
+    "name": "Women'S Arcane Anime Graphic T-Shirt - Trendy Graffiti Streetwear Design, Casual All-Season Wear",
+    "price": 13378,
+    "Category": "shirt",
+    "customer": "women",
+    "image": "products/shirt1.webp"
+  },
+  {
+    "id": 6,
+    "name": "Character from League of Legends And Arcane, Printed T-Shirt, Round Neck Short Sleeve Top",
+    "price": 12000,
+    "Category": "shirt",
+    "customer": "women",
+    "image": "products/shirt4.webp"
+  },
+  {
+    "id": 7,
+    "name": "Men'S Oversized Graphic T-Shirt",
+    "price": 15040,
+    "Category": "hoodie",
+    "customer": "all",
+    "image": "products/hoodie 3.webp"
+  },
+  {
+    "id": 8,
+    "name": "Arcane Inspired Casual Short Sleeve Round Neck Tee, Spring Summer Comfortable Playwea",
+    "price": 8000,
+    "Category": "shirt",
+    "customer": "kids",
+    "image": "products/kids5.webp"
+  },
+  {
+    "id": 9,
+    "name": "Arcane Heimerdinger Minimalist Logo Baseball Cap - Adjustable Snapback, Lightweight Polyeste",
+    "price": 7000,
+    "Category": "cap",
+    "customer": "all",
+    "image": "products/cap3.webp"
+  },
+  {
+    "id": 10,
+    "name": "Arcane Heimerdinger Minimalist Logo Baseball Cap - Adjustable Snapback, Lightweight Polyeste",
+    "price": 7050,
+    "Category": "cap",
+    "customer": "all",
+    "image": "products/cap2.webp"
+  },
+  {
+    "id": 11,
+    "name": "Anime Arcane League Season 2 Graphic Hoodie",
+    "price": 14000,
+    "Category": "hoodie",
+    "customer": "all",
+    "image": "products/hoodie2.webp"
+  },
+  {
+    "id": 12,
+    "name": "Character from League of Legends And Arcane, Printed T-Shirt, Round Neck Short Sleeve Top",
+    "price": 8900,
+    "Category": "shirt",
+    "customer": "all",
+    "image": "products/shirt3.webp"
+  },
+  {
+    "id": 13,
+    "name": "Arcane-Inspired Breathable Short Socks",
+    "price": 4050,
+    "Category": "others",
+    "customer": "all",
+    "image": "products/socks.webp"
+  },
+  {
+    "id": 14,
+    "name": "Arcane Fantasy Tote Bag - Vibrant Video Game",
+    "price": 5570,
+    "Category": "others",
+    "customer": "all",
+    "image": "products/bag.webp"
+  },
+  {
+    "id": 15,
+    "name": "Arcane League of Legends Inspired Gaming Pillowcase ",
+    "price": 6500,
+    "Category": "others",
+    "customer": "all",
+    "image": "products/pillow.webp"
+  },
+  {
+    "id": 16,
+    "name": "Casual Graphic Print Hoodie ",
+    "price": 18500,
+    "Category": "hoodie",
+    "customer": "all",
+    "image": "products/hoodie7.webp"
+  },
+  {
+    "id": 17,
+    "name": " Arcane-Inspired Breathable Short Socks",
+    "price": 4300,
+    "Category": "others",
+    "customer": "all",
+    "image": "products/socks2.webp"
+  }
+]
